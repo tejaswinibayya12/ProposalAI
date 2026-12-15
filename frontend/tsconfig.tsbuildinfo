@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/store.ts","./src/components/askpanels.tsx","./src/components/markdowntext.tsx","./src/components/workspace.tsx","./src/pages/ask.tsx","./src/pages/knowledgebase.tsx"],"version":"5.9.3"}

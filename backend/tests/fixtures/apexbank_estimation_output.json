@@ -1,0 +1,28 @@
+{
+  "resources": [
+    {"role": "Data Engineer", "person_weeks": 20.0, "hourly_rate": null},
+    {"role": "Cloud Architect", "person_weeks": 15.0, "hourly_rate": null},
+    {"role": "Data Scientist", "person_weeks": 25.0, "hourly_rate": null},
+    {"role": "Security Specialist", "person_weeks": 10.0, "hourly_rate": null},
+    {"role": "Project Manager", "person_weeks": 10.0, "hourly_rate": null}
+  ],
+  "duration_weeks": 24.0,
+  "vendor_cost": 720000.0,
+  "infrastructure_cost": 500000.0,
+  "contingency_pct": 10.0,
+  "assumptions": [
+    "The project scope includes the development and deployment of the specified components.",
+    "Vendor costs are based on synthetic estimates and should be validated with actual quotes.",
+    "Infrastructure costs are estimated based on typical usage patterns for the specified technologies.",
+    "The duration accounts for development, testing, and deployment phases.",
+    "Resource allocation assumes full-time engagement for the specified person-weeks.",
+    "MISSING RATES (cost for these roles is 0 until provided): Data Engineer, Cloud Architect, Data Scientist, Security Specialist, Project Manager"
+  ],
+  "missing_rates": [
+    "Data Engineer",
+    "Cloud Architect",
+    "Data Scientist",
+    "Security Specialist",
+    "Project Manager"
+  ]
+}

@@ -1,0 +1,23 @@
+## Role-based synthetic hourly rates
+
+Engagement Manager: ₹2,200 per hour
+
+Business Analyst: ₹1,500 per hour
+
+Solution Architect: ₹2,400 per hour
+
+Data Engineer: ₹1,800 per hour
+
+Data Modeler: ₹1,900 per hour
+
+BI Developer: ₹1,600 per hour
+
+ML Engineer: ₹2,100 per hour
+
+QA Engineer: ₹1,300 per hour
+
+Cloud/DevOps Engineer: ₹1,900 per hour
+
+Security Engineer: ₹2,200 per hour
+
+Technical Writer/Trainer: ₹1,100 per hour

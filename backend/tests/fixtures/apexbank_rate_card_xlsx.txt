@@ -1,0 +1,79 @@
+# Role Rate Card
+
+Role
+
+Synthetic Hourly Rate (INR)
+
+Rate Basis
+
+Engagement Manager
+
+2300
+
+Illustrative blended rate; not Techwave pricing
+
+Retail Business Analyst
+
+1600
+
+Illustrative blended rate; not Techwave pricing
+
+Solution Architect
+
+2500
+
+Illustrative blended rate; not Techwave pricing
+
+Data Engineer
+
+1850
+
+Illustrative blended rate; not Techwave pricing
+
+Data Modeler
+
+1950
+
+Illustrative blended rate; not Techwave pricing
+
+BI Developer
+
+1650
+
+Illustrative blended rate; not Techwave pricing
+
+ML Engineer
+
+2200
+
+Illustrative blended rate; not Techwave pricing
+
+API Developer
+
+1900
+
+Illustrative blended rate; not Techwave pricing
+
+QA Engineer
+
+1350
+
+Illustrative blended rate; not Techwave pricing
+
+Cloud/DevOps Engineer
+
+2000
+
+Illustrative blended rate; not Techwave pricing
+
+Security Engineer
+
+2250
+
+Illustrative blended rate; not Techwave pricing
+
+Technical Writer/Trainer
+
+1150
+
+Illustrative blended rate; not Techwave pricing

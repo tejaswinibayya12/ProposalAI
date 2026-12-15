@@ -1,0 +1,26 @@
+# PostgreSQL 16 + pgvector for ProposalAI (app tables AND vector search live in this one database).
+#   docker compose up -d db
+#   -> postgresql://proposalai:proposalai@localhost:5432/proposalai
+# Change the password before using this anywhere except your own laptop.
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    container_name: proposalai-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: proposalai
+      POSTGRES_PASSWORD: proposalai
+      POSTGRES_DB: proposalai
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./docker/initdb:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U proposalai -d proposalai"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  pgdata:

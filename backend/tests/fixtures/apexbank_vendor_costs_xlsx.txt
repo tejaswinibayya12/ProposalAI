@@ -1,0 +1,37 @@
+# Services & Vendor Costs
+
+Service / Vendor
+
+Description
+
+Estimated Cost (INR)
+
+Basis / Notes
+
+Cloud platform services (synthetic estimate)
+
+Cloud hosting and managed storage/compute
+
+420000
+
+Synthetic planning allowance; validate with vendor quote
+
+Data integration connector vendor (synthetic)
+
+Connector subscription and setup allowance
+
+120000
+
+Synthetic planning allowance; validate with vendor quote
+
+BI platform vendor (synthetic)
+
+Analytics licensing allowance for project period
+
+180000
+
+Synthetic planning allowance; validate with vendor quote
+
+TOTAL VENDOR / PLATFORM
+
+720000

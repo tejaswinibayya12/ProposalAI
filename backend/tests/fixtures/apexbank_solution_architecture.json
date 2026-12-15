@@ -1,0 +1,33 @@
+{
+  "components": [
+    {"name": "Data Integration Layer", "technology": "API Gateway", "purpose": "Facilitate secure integration of card, UPI, internet banking, mobile banking, account, customer, and case-management feeds."},
+    {"name": "Cloud Lakehouse", "technology": "AWS Lake Formation", "purpose": "Provide a secure cloud-based data lakehouse with raw, validated, curated, and feature-serving layers."},
+    {"name": "Data Quality Monitoring", "technology": "AWS Glue DataBrew", "purpose": "Implement data quality, reconciliation, lineage, and freshness monitoring."},
+    {"name": "Risk Scoring Engine", "technology": "AWS SageMaker", "purpose": "Develop near-real-time transaction risk scoring and investigator prioritization models."},
+    {"name": "Dashboard Layer", "technology": "AWS QuickSight", "purpose": "Deliver fraud operations, channel risk, loss trend, and model monitoring dashboards."},
+    {"name": "Security Layer", "technology": "AWS IAM and KMS", "purpose": "Implement encryption, tokenization, least-privilege access, retention controls, and disaster recovery."}
+  ],
+  "integrations": [
+    "Integration of source systems with the Data Integration Layer via secure APIs.",
+    "Data flow from the Data Integration Layer to the Cloud Lakehouse.",
+    "Data consumption by the Risk Scoring Engine and Dashboard Layer from the Cloud Lakehouse."
+  ],
+  "data_flows": [
+    {"source": "Data Integration Layer", "target": "Cloud Lakehouse", "description": "Ingest data from various source systems into the lakehouse."},
+    {"source": "Cloud Lakehouse", "target": "Risk Scoring Engine", "description": "Provide curated data for risk scoring and investigator prioritization."},
+    {"source": "Cloud Lakehouse", "target": "Dashboard Layer", "description": "Supply data for operational dashboards and monitoring."}
+  ],
+  "infrastructure": [
+    "AWS Cloud infrastructure for hosting the Lakehouse, Data Integration Layer, and other components.",
+    "Secure network configurations and access controls."
+  ],
+  "technologies": [
+    "AWS Lake Formation",
+    "AWS Glue DataBrew",
+    "AWS SageMaker",
+    "AWS QuickSight",
+    "AWS IAM",
+    "AWS KMS",
+    "API Gateway"
+  ]
+}
